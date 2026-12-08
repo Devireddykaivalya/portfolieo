@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4358 >>
+stream
+BT /F2 16 Tf 1 0 0 1 138 755 Tm (DEVIREDDY VENKATA NAGA KAIVALYA) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 182 740 Tm (dkaivalyareddy135@gmail.com  |  +91 8919978387  |  LinkedIn) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 725 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.6 w 48 721 m 564 721 l S
+BT /F1 9.2 Tf 1 0 0 1 48 709 Tm (Computer Science Engineering graduate \(2026\) with strong analytical and problem-solving skills, hands-on) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 696.5 Tm (proficiency in Python, SQL, and foundational AI/ML and Generative AI. Experienced in designing normalized) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 684 Tm (relational schemas, auditing data integrity and access controls, and authoring technical documentation.) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 671.5 Tm (Oracle AI Vector Search Certified Professional building scalable web applications and data-driven solutions.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 654 Tm (TECHNICAL SKILLS) Tj ET
+0.6 w 48 650 m 564 650 l S
+BT /F1 9.2 Tf 1 0 0 1 48 638 Tm (Python: Lists, Tuples, Dictionaries, Sets, Operators, Functions, Object-Oriented Programming \(OOP\)) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 625.5 Tm (SQL \(Core & Advanced\): DDL, DML, DQL, DCL, TCL, Joins, Clauses, Constraints, Keys, Window Functions, Triggers, Indexes) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 613 Tm (Databases & Web: MySQL, MySQL Workbench, Schema Design, ER Modeling, Data Integrity, HTML5, CSS3, JS, React) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 600.5 Tm (AI, ML & GenAI: Supervised ML \(XGBoost, SVM, Random Forest, Naive Bayes\), Feature Extraction, Gemini API) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 588 Tm (Documentation & Tools: Technical Documentation, Git, GitHub, Google Colab, MS Excel) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 570.5 Tm (EXPERIENCE) Tj ET
+0.6 w 48 566.5 m 564 566.5 l S
+BT /F2 9.5 Tf 1 0 0 1 48 554.5 Tm (Database & Full Stack Contributor | CONZURA Sign Management System \(Jun 2026 - Aug 2026\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 542.5 Tm (- Designed and implemented a normalized 15-table MySQL schema using DDL, establishing PK/FK constraints,) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 531 Tm (  role-based access controls \(RBAC\), and audit tracking across user workflows.) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 519.5 Tm (- Audited database tables against application datasources, identified schema inconsistencies and missing entity) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 508 Tm (  controls, and reconciled data models to enforce end-to-end data integrity.) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 496.5 Tm (- Authored structured schema documentation; built front-end workflows in React/Vite via Git/GitHub.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 48 483.5 Tm (Full Stack Web Development Intern | Edu Tantr \(Remote\) \(Jul 2025 - Sep 2025\)) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 471.5 Tm (- Developed a Hotel Management System handling room reservations, customer records, and reporting \(HTML/CSS/JS\).) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 460 Tm (- Diagnosed functional defects, maintained version control, and delivered milestones on schedule remotely.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 442 Tm (PROJECTS) Tj ET
+0.6 w 48 438 m 564 438 l S
+BT /F2 9.5 Tf 1 0 0 1 48 426 Tm (AI-POWERED RESUME SCREENING SYSTEM \(2025\) | Python, XGBoost, SVM, Random Forest, Naive Bayes) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 414 Tm (- Built an end-to-end ML classification pipeline applying preprocessing and text feature extraction to rank candidates.) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 402.5 Tm (- Benchmarked XGBoost, SVM, Random Forest, and Naive Bayes models for consistent screening outputs.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 48 389.5 Tm (AUTOMATIC ACCIDENT PREVENTION SYSTEM \(2024\) | Python, Machine Learning, YOLO, Fast R-CNN) Tj ET
+BT /F1 9 Tf 1 0 0 1 56 377.5 Tm (- Developed a predictive risk-identification model extracting environmental and situational risk factors to flag hazards.) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 359.5 Tm (EDUCATION) Tj ET
+0.6 w 48 355.5 m 564 355.5 l S
+BT /F2 9.2 Tf 1 0 0 1 48 343.5 Tm (Saveetha School of Engineering, Chennai | B.E. Computer Science Engineering | CGPA: 8.4/10 \(Aug 2022 - Jul 2026\)) Tj ET
+BT /F2 10.5 Tf 1 0 0 1 48 325.5 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+0.6 w 48 321.5 m 564 321.5 l S
+BT /F1 9.2 Tf 1 0 0 1 48 309.5 Tm (- Oracle AI Vector Search Certified Professional - Oracle) Tj ET
+BT /F1 9.2 Tf 1 0 0 1 48 297.5 Tm (- Best Poster Award: Best Achiever Award for Outstanding Performance for my project \(2024\)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004661 00000 n 
+0000004731 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4806
+%%EOF
