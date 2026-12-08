@@ -13,7 +13,7 @@ export const portfolioData: PortfolioData = {
     roleHeadline: "Computer Science Engineer | Aspiring Software Developer",
     shortIntro:
       "I am a Computer Science Engineering graduate (2026) focused on software development, structured problem-solving, normalized relational databases, and practical full-stack and AI/ML applications.",
-    location: "Chennai, India",
+    location: "Hyderabad, India",
     email: "dkaivalyareddy135@gmail.com",
     phone: "+91 8919978387",
     resumeUrl: "/Devireddy_Kaivalya_Resume.pdf",
@@ -30,7 +30,7 @@ export const portfolioData: PortfolioData = {
       { label: "Degree", value: "B.E. CSE (2026) • CGPA 8.4/10" },
       { label: "Certification", value: "Oracle AI Vector Search Certified" },
       { label: "Focus", value: "Full-Stack Web, MySQL & Applied AI" },
-      { label: "Location", value: "Chennai, India" },
+      { label: "Location", value: "Hyderabad, India" },
     ],
   },
 
@@ -138,7 +138,7 @@ export const portfolioData: PortfolioData = {
       id: "conzura-2026",
       role: "Database & Full Stack Contributor",
       organization: "CONZURA Sign Management System",
-      location: "Chennai, India",
+      location: "Hyderabad, India",
       duration: "Jun 2026 – Aug 2026",
       summary:
         "Designed relational database architecture, audited application datasources for integrity, and contributed React/Vite front-end workflows.",
